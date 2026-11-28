@@ -5,6 +5,7 @@ Aucun code ici. Les sites ont chacun leur dépôt.
 
 | Fichier | Contenu |
 |---|---|
+| [REPRISE.md](REPRISE.md) | **À lire en premier pour reprendre le travail** : but, dépôts, état, pièges, prochaines étapes. |
 | [topo.md](topo.md) | Le topo de départ : situation des deux assos, recommandations, plan d'action, brief technique. |
 | [decisions.md](decisions.md) | Journal des décisions prises, avec la date et la personne qui a tranché. |
 | [reunions/](reunions/) | Un fichier par réunion : ordre du jour, puis compte rendu. |

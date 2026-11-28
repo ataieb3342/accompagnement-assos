@@ -4,7 +4,7 @@ Dépôt de pilotage de l'accompagnement numérique bénévole de deux associatio
 - **Aider à Agir** (Grésilles, Dijon) : site Wix existant, gérants sur le départ, priorité à la récupération des accès.
 - **Quartier Libre 21** (Chenôve) : pas de site. Une page vitrine est en cours dans le dépôt `quartierlibre21-site`, et une conférence est prévue fin janvier 2027.
 
-Le document de référence est `topo.md`. Les décisions sont dans `decisions.md`, les réunions (dimanche 17h30) dans `reunions/AAAA-MM-JJ.md`.
+Pour reprendre le travail, lire d'abord `REPRISE.md` (état et prochaines étapes, à tenir à jour en fin de session). Le document de référence est `topo.md`. Les décisions sont dans `decisions.md`, les réunions (dimanche 17h30) dans `reunions/AAAA-MM-JJ.md`.
 
 Dépôts : provisoirement sur le compte perso `ataieb3342` (décision du 28/11/2026). Le site `quartierlibre21-site` doit passer dans une organisation GitHub de l'asso avant sa mise en ligne : le rappeler si une étape de mise en ligne est abordée avant ce transfert.
 
