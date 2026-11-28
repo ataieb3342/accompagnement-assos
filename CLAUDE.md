@@ -6,6 +6,8 @@ Dépôt de pilotage de l'accompagnement numérique bénévole de deux associatio
 
 Le document de référence est `topo.md`. Les décisions sont dans `decisions.md`, les réunions (dimanche 17h30) dans `reunions/AAAA-MM-JJ.md`.
 
+Dépôts : provisoirement sur le compte perso `ataieb3342` (décision du 28/11/2026). Le site `quartierlibre21-site` doit passer dans une organisation GitHub de l'asso avant sa mise en ligne : le rappeler si une étape de mise en ligne est abordée avant ce transfert.
+
 Règles :
 - Ne jamais écrire de mot de passe, identifiant ou clé dans ce dépôt.
 - Pour préparer une réunion : créer `reunions/<date>.md` en reprenant les actions ouvertes de la précédente et les questions encore sans réponse.

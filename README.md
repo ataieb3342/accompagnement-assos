@@ -13,8 +13,10 @@ Aucun code ici. Les sites ont chacun leur dépôt.
 
 | Asso | Dépôt | État |
 |---|---|---|
-| Quartier Libre 21 | `quartierlibre21-site` | Squelette prêt (Next.js + Keystatic), textes provisoires |
+| Quartier Libre 21 | [ataieb3342/quartierlibre21-site](https://github.com/ataieb3342/quartierlibre21-site) | Site prêt (Next.js + Keystatic), textes provisoires, pas encore en ligne |
 | Aider à Agir | aucun | Refonte non décidée, on reste sur Wix pour l'instant (cf. topo §1.3) |
+
+> **Provisoire** : les dépôts sont pour l'instant sur le compte perso `ataieb3342`. Le site devra être transféré vers une organisation GitHub de Quartier Libre 21 avant sa mise en ligne (procédure dans son README). Ce dépôt de pilotage, lui, peut rester sur le compte perso : c'est le suivi du bénévole, pas un bien de l'asso.
 
 ## Règle d'or
 
